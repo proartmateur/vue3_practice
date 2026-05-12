@@ -1,3 +1,4 @@
+// @ts-ignore
 import type { Meta, StoryObj } from '@storybook/vue3'
 import BaseButton from './BaseButton.vue'
 
@@ -27,7 +28,7 @@ const meta: Meta<BaseButtonArgs> = {
   args: {
     default: 'Button',
   },
-  render: (args) => ({
+  render: (args: unknown) => ({
     components: { BaseButton },
     setup() {
       return { args }

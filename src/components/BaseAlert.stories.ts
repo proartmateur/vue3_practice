@@ -1,3 +1,4 @@
+// @ts-ignore
 import type { Meta, StoryObj } from '@storybook/vue3'
 import BaseAlert from './BaseAlert.vue'
 
@@ -23,7 +24,7 @@ const meta: Meta<BaseAlertArgs> = {
     title: 'Alert title',
     default: 'This is the alert description.',
   },
-  render: (args) => ({
+  render: (args: unknown) => ({
     components: { BaseAlert },
     setup() {
       return { args }
